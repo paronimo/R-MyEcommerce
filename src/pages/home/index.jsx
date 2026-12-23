@@ -1,16 +1,14 @@
 import { Link } from 'react-router-dom';
 import Header from './header.jsx';
 import Footer from './footer.jsx';
-import './home.css';
 
 const Home = () => {
   // Simulamos datos de sesión requeridos por la US#6
   const username = "Maciel"; 
-
+  
   return (
     <div className="home-page">
       <Header user={username} />
-      
       <div className="home-content">
         <h2>¿Qué es lo que te interesa gestionar hoy?</h2>
         

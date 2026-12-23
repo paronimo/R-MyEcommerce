@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const db = require('../db/database'); // Importamos el archivo de arriba
+const db = require('./database'); // Importamos el archivo de arriba
+
 
 // GET /api/products -> Trae todos los ataúdes, parcelas y lápidas de SQLite
 router.get('/api/products', (req, res) => {
